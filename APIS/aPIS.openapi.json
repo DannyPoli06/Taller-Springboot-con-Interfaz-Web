@@ -1,0 +1,249 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Módulo predeterminado",
+    "description": "",
+    "version": "1.0.0"
+  },
+  "tags": [],
+  "paths": {
+    "/demoJPA/persons": {
+      "get": {
+        "summary": "Personas",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "name": "DANIEL",
+                "lastName": "DIAZ",
+                "age": 20
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": [
+                  {
+                    "id": 52,
+                    "name": "DANIEL",
+                    "lastName": "DIAZ",
+                    "age": 20
+                  },
+                  {
+                    "id": 102,
+                    "name": "Daiel",
+                    "lastName": "Diaz",
+                    "age": 22
+                  },
+                  {
+                    "id": 152,
+                    "name": "Alex",
+                    "lastName": "Barba",
+                    "age": 22
+                  },
+                  {
+                    "id": 153,
+                    "name": "Andres",
+                    "lastName": "Bedon",
+                    "age": 23
+                  },
+                  {
+                    "id": 154,
+                    "name": "Carlos",
+                    "lastName": "Ortiz",
+                    "age": 25
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "security": []
+      },
+      "post": {
+        "summary": "Agregado de personas1,2,3",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "name": "Cristian",
+                "lastName": "Quimbo",
+                "age": 21
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": "Persona creada correctamente"
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/demoJPA/persons/157": {
+      "get": {
+        "summary": "Bucar por ID",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "name": {
+                      "type": "string"
+                    },
+                    "lastName": {
+                      "type": "string"
+                    },
+                    "age": {
+                      "type": "integer"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "name",
+                    "lastName",
+                    "age"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/demoJPA/156": {
+      "patch": {
+        "summary": "Actualizar",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {}
+              },
+              "example": {
+                "lastName": "CUUZCO"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": {
+                      "type": "integer"
+                    },
+                    "name": {
+                      "type": "null"
+                    },
+                    "lastName": {
+                      "type": "string"
+                    },
+                    "age": {
+                      "type": "null"
+                    }
+                  },
+                  "required": [
+                    "id",
+                    "name",
+                    "lastName",
+                    "age"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/demoJPA/persons/52": {
+      "delete": {
+        "summary": "borarr person",
+        "deprecated": false,
+        "description": "",
+        "tags": [],
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {}
+                },
+                "example": "Persona eliminada correctamente"
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    }
+  },
+  "components": {
+    "schemas": {},
+    "responses": {},
+    "securitySchemes": {}
+  },
+  "servers": [],
+  "security": []
+}
